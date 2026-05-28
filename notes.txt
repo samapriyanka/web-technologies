@@ -1,0 +1,831 @@
+FullStack
+*********
+    end to end development called as FullStack development
+    FullStack includes
+            1) Frontend
+            2) Backend
+            3) DataBase
+            4) Deployment
+            5) AI (Artificial Intellegence)
+
+Frontend
+********
+    as a "end user" we are able to interact with "Frontend"
+    Ex.
+            click login button
+            enter username
+            enter OTP
+            ---
+            ---
+            ---
+
+    Frontend technologies are not secured, because we are able to view the source code in browser
+    Ex.
+            right click --> view page source
+    
+    below technologies are used to build the Frontend
+    HTML / HTML5.x
+    CSS / CSS3.x
+    JavaScript
+    React
+    Angular
+    ---
+    ---
+    ---
+    ---
+
+    As a end user, we are unable to interact with "Backend"
+    by using "Backend", we are able to provide secuirity to business logic
+    below technologies are used to build Backend
+    1) Java
+    2) Python
+    3) NodeJS
+    4) DotNet
+    ---
+    ---
+    ---
+
+DataBases
+*********
+    DataBases are used to persist(save) the Data
+    we have two types DataBases
+    1) SQL
+    2) NoSQL
+
+    SQL DataBases Examples                      NoSQL
+    **********************                      *****
+    Oracle                                      MongoDB
+    MySQL                                       CassandraDB
+    SQLServer                                   chromedb
+    ---                                         ---
+    ---                                         ---
+    ---                                         ---
+
+    NoSQL DataBases are light weight DataBases compared to SQL DataBases
+    NoSQL DataBases consumes less bandwidth and less burden on hardware
+
+Deployment
+**********
+    making application live called as Deployment
+    (make available to public)
+
+    below servers are used to implement Deployment
+    1) AWS (Amazon Web Services)
+    2) Microsoft Azure
+    3) GCP
+    4) Heroku
+    5) Netlify
+    6) vercel
+    ---
+    ---
+    ---
+    ---
+
+AI Integration (Gen AI Integration)
+***********************************
+    we are able to Integrte Gen AI to FullStack development
+    Ex.
+            chatgpt
+            ClaudeAI
+            Gamma
+            Perplexity
+            NotebookLM
+            Gemini AI
+            ---
+            ---
+            ---
+
+Software Installations
+**********************
+1) download and install visual studio code
+
+    website : https://code.visualstudio.com/download
+
+2) enable AutoSave
+        click File ---> enable AutoSave
+        what ever applications we are developing, will save Automatically
+
+3) install LiveServer plugin
+        helps to execute HTML,CSS and JavaScript in browsers
+
+        Extensions --> Search "Live Server" --> select "Live Server" --> click install
+
+
+HTML
+****
+    HTML Stands for Hyper Text Markup Language
+    HTML, used to develop static web pages
+    we have two types of web applications
+    1) static web application
+    2) dynamic web application
+    static web application
+    **********************
+        content fixed irrespective of location called as static web application
+        Ex.
+                w3schools
+                tutorial points
+                ---
+                ---
+                ---
+    dynamic web application
+    ***********************
+        content varies based on location called as dynamic web application
+        Ex.
+                Swiggy
+                Zomoto
+                Rapido
+                ola
+                --
+                --
+                --
+
+    Latest version is HTML5.x
+    HTML Released by "Tim Berners Lee"
+    HTML is "Tag Based" Markup Language
+    Ex.
+        <table></table>
+        <head></head>
+        <body></body>
+        <h1></h1>
+        <p></p>
+        <br>
+        <hr>
+        ---
+        ---
+        ---
+
+    Tags divided into two types
+    1) paired/container tags
+    2) non-paired / non-container tags
+
+    paired/container tags
+    *********************
+        paired/container tags containes both opening tag and closing tag
+        Ex.
+                <html></html>
+                <head></head>
+                <body></body>
+                ---
+                ---
+                ---
+    non-paired / non-container tags
+    *******************************
+        non-paired / non-container tags containes only opening tag
+        Ex.
+                <br>
+                <hr>
+                <img>
+                ---
+                ---
+                ---
+    
+    each tag enclosed with <>
+    closing tag containes /
+
+    HTML Element
+    ************
+        combination of opening tag, content and closing tag called as HTML Element
+        HTML Elements are also called as building block of webpages
+
+what are the differences between HTML and HTML5 ?
+
+HTML5, Released new tags
+These Tags technically called as Semantic Elements
+Semantic Elements increases "application readability"
+
+13-May-2026
+***********
+websocket
+    websocket api, used to develop chat application
+    websocket api, available in HTML5
+
+webworker
+    webworker api, used to execute tasks at background with the help of JavaScript
+    webworker api also released in HTML5
+
+storages
+    HTML5, supports two types of storages
+    1) local storage
+    2) session storage
+
+    local storage
+        when ever we close the browser (or) opens new tab in browser, we never lost data from localstorage
+        Ex.
+                cart in ecommerce application
+
+    session storage
+        when ever we close the browser (or) opens the new tab, we will lost data from session storage
+        Ex.
+                payment gateways in ecommerce-application
+
+    geolocation
+        geolocation api, used to find the location of particular object
+        Ex.
+            latitude
+            longitude
+
+        geolocation api also available in HTML5
+
+    drag & drop
+        drag & drop api also available in HTML5
+        we are able to "drag and drop" of particular HTML element
+
+Structure of webpage
+********************
+DOCTYPE
+ROOT SECTION
+    HEAD SECTION
+        METADATA
+
+    BODY SECTION
+        MAIN CONTENT
+
+DOCTYPE Representing HTML version
+browsers only understands DOCTYPE
+below DOCTYPE Representing HTML5
+
+            <!DOCTYPE html>
+
+<html></html> tag, used to create ROOT Section of webpage
+<head></head> tag, used to create HEAD Section of webpage
+<body></body> tag, used to create BODY Section of webpage
+
+information about webpage called as METADATA
+<meta> is the non paired tag, used to define METADATA
+we will define METADATA, under HEAD Section of webpage
+Ex.
+        author
+        version
+        description
+        ---
+        ---
+        ---
+
+we will define main content under body Section of webpage
+Ex.
+    Tables
+    Forms
+    Headings
+    Paragraphs
+    ---
+    ---
+    ---
+
+14-May-2026
+***********
+Attributes
+    Attributes, enhances HTML Element functionality
+    Attributes applicable to only opening tag
+    Attributes are key & value pairs
+    key & value separated by using "="
+    key & value pairs separated by using space(" ")
+
+IDE Stands for Integrated Development Environment
+IDE'S are used to build the applications
+Ex.
+    Notepad
+    wordpad
+    Ecilipse
+    VSCode
+    ---
+    ---
+    ---
+
+VSCode(Visual Studio Code) is Recomended IDE, to build web application
+VSCode Provided by Microsoft and Open source IDE
+
+extension for HTML Pages are ".html" (or) ".htm"
+extension for CSS files are ".css"
+extension for JavaScript files are ".js"
+
+web browsers are used to execute the HTML,CSS and JavaScript
+Ex.
+        Google Chrome
+        Mozilla
+        Opera
+        Safari
+        ---
+        ---
+        ---
+
+CSS Stands for Cascading Style Sheet
+CSS, used to apply Styles to web pages
+Current version is CSS3.X
+
+JavaScript is the Scripting Language
+JavaScript, used to build duynamic web pages
+JavaScript Released by "Netscape"
+Current version is ES13
+ES Stands for ECMA Script
+ECMA Stands for Europian Computers Manufacturing Association
+
+what are the differences between library and framework ?
+*********************************************************************************************************
+                library                         framework
+*********************************************************************************************************
+1) library containes predefined                framework also containes predefined code developed
+   code developed by vendors                   by vendors
+
+2) Ex.                                          Ex.
+        ReactJS                                         Angular
+        JQuery                                          BootStrap
+
+3) no rules and regulations                     we must follow rules and regulations while using
+   while using library                          framework
+
+4) library is cheaper in budget wise            framework is costlier in budget wise
+
+5) library have more audience compared          framework have less audience compared to library
+   to framework
+
+6) library recomended for to build              framework suggested to build large scale
+   small scale and medium scale                 web applications
+   web applications
+*********************************************************************************************************
+15-May-2026
+***********
+
+Headings
+********
+    HTML supports 6 types of Headings
+    
+    <h1></h1>   main heading
+    <h2></h2>   sub heading
+    <h3></h3>       ""
+    <h4></h4>       ""
+    <h5></h5>       ""
+    <h6></h6>       ""
+
+    <h1></h1> is the large heading
+    <h6></h6> is the least(small) heading
+
+External Stylesheet
+*******************
+    <link> tag, is used to include external style sheets
+    <link> tag is non paired tag
+    <link> tag supports two attributes
+        1) rel = "stylesheet"
+        2) href = "path and name of the css file"
+    syntax.
+        <link rel="stylesheet" href="headings.css">
+
+grouping of selectors
+*********************
+    applying styles to more than one element at a time called as grouping of selectors
+    syntax.
+            h1,p,table,form{
+
+            }
+block level elements
+********************
+    each element starts with "new line" and ocupies "100% width" called as "block level" element
+    Ex.
+            headings
+            paragraphs
+            ---
+            ---
+            ---
+    below css snippet, used to convert block level to inline display
+
+            display : inline-block;
+
+inline elements
+***************
+    each element never starts with new line, and ocupies only required width
+    Ex.
+            images
+            buttons
+            anchor elements
+            ---
+            ---
+            ---
+    below css snippet used to convert inline display to block level display
+    
+            display: block;
+
+padding
+*******
+    space around the content called as padding in css
+    Ex.
+        padding: 20px;
+
+margin
+******
+    space around the html element called as margin
+    Ex.
+        margin: 20px;
+
+box-model in css
+****************
+    combination of padding, border and margin called as box-model in css
+
+
+16-May-2026
+***********
+paragraphs
+    <p></p> tag, used to display paragraphs in webpages
+
+
+18-May-2026
+***********
+divisions
+    divisions are used to select the portion of webpage
+    <div></div> tag, used to create divisions in webpages
+    <div></div> tag is block level element
+
+class selector in css
+*********************
+    class selector in css starts with "." (dot)
+    class selector may duplicate
+
+    syntax.
+
+    HTML                                CSS
+    ****                                ***
+
+    <p class="c1"></p>                  .c1{}
+
+    <div class="c2 c3"></div>           .c2{}
+                                        .c3{}
+
+id selector in css
+******************
+    id selector starts with "#"
+    id selector must be unique, we may not duplicate
+    
+    syntax.
+        HTML                            CSS
+        ****                            ***
+        <p id="id1"></p>                #id1{}
+
+        
+element selector (tag selector)
+*******************************
+    styles applied based on tag name (element name) called as element selector(tag selector)
+    syntax.
+        HTML                        CSS
+        ****                        ***
+        <p></p>                     p{}
+        <h1></h1>                   h1{}
+
+decendent selector
+******************
+    select one element under another element called as decendent selector
+    syntax.
+    
+    HTML                            CSS
+    ****                            ***
+    <div>                           div h1{}
+        <h1></h1>
+    </div>
+
+    <div>                           div p{}
+        <div>
+            <div>
+                <p></p>
+            </div>
+        </div>
+    </div>
+
+    Note : decendent selector will select particular element with "any depth"
+
+19-May-2026
+***********
+buttons
+-------
+    <button></button> tag, is used to display the buttons on webpages
+    <button></button> tag is inline element
+    syntax.
+            <button>                <button>
+                Login                      Register
+            </button>               </button>
+
+internal styles
+***************
+    writing styles inside the webpage, called as internal styles
+    <style></style> tag, used to write the internal styles
+    syntax.
+        <!DOCTYPE html>
+        <html>
+            <head>
+                <style>
+                    //Styles
+                </style>
+            </head>
+            ---
+            ---
+            ---
+        </html>
+
+what are the differences between external styles and internal styles ?
+
+***************************************************************************************
+            external styles                     internal styles
+***************************************************************************************
+1) <link> tag, used to include              <style></style> tag, used to write the
+   the external styles                      internal styles
+
+2) <link> tag is non paired                 <style></style> tag is paired tag
+   tag
+        Attributes:
+                1) rel="stylesheet"
+                2) href=""
+
+3) we can achieve styles reusability        we can't achieve styles reusability
+***************************************************************************************
+
+images
+******
+    <img> tag, used to display the images in webpages
+    <img> tag is non-paired tag
+    <img> tag is inline element
+
+    Attributes
+    1) width
+        used to define image width
+    2) height
+        used to define image height
+    3) src
+        used to refer image path (absolute path)
+    4) alt
+        alt attribute, used to display alternative text
+        if image display fails, automatically alternative text will display
+
+pseudo classes
+**************
+    pseudo classes, are used to set special state to an element
+    we will apply pseudo classes with the help of ":"
+    Ex.
+            :hover
+            :nth-child(odd)
+            :nth-child(even)
+            :first-child
+            :last-child
+            ---
+            ---
+            ---
+            ---
+
+https://github.com/toolsknowledge/careerit.git
+
+Anchor Element
+**************
+    <a></a> tag, used to create "anchor elements"
+    anchor elements are also called as "hyperlinks"
+    hyperlinks used to navigate from "one webpage to another webpage"
+    hyperlinks are also used to open "external websites"
+    <a></a> tag is "inline element"
+
+    attributes
+    1) target="_blank"
+        used to open the new tab in browser
+
+    2) href
+        used to target the destination resource
+
+how many ways can we apply styles ?
+
+    we can apply styles in three ways
+    1) external styles
+    2) internal styles
+    3) inline styles
+
+    <link> tag, used to apply external styles
+    <style></style> tag, used to create internal styles
+    style attribute, used to apply inline styles
+
+explain css specificity rule ?
+
+    inline styles(style attribute) > id selector > class selector > element selector > universal selector
+
+    Note : "*" used to represent the universal selector
+
+font-awesome
+************
+    font-awesome is the css library
+    font-awesome library, used to display the symbols
+    Ex.
+        rupee
+        dollar
+        euro
+        facebook
+        google
+        ---
+        ---
+        ---
+
+    we will include font-awesome CDN, in head section of webpage
+    CDN Stands for Content Delivery Network
+
+    <link rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <i></i> tag, used to display symbols
+    Ex.
+        <i class="fa fa-inr"></i>.          Rupee
+        <i class="fa fa-dollar"></i>        dollar
+        <i class="fa fa-cart"></i>          cart
+        <i class="fa fa-trash"></i>         recycle bin
+
+Tables
+******
+    collection of rows and columns called as Table
+
+Tags
+****
+    <table></table> tag, used to display the tables
+    <tr></tr> tag, used to create the rows
+    <th></th> tag, used to display headings
+    <td></td> tag, used to display table cell data
+
+    Note : in general all "headings" in "row1"
+
+Attributes
+**********
+1) border
+    used to draw border to the table
+    Ex.
+        border="1"
+
+2) align="left" / "center" / "right"
+    used to align the table
+    default alignment is "left"
+
+3) cellpadding
+    space around the "table cell content" called as cellpadding
+    Ex.
+        cellpadding="20px"
+
+4) cellspacing
+    space between "table cells" called as cellspacing
+    Ex.
+        cellspacing="20px"
+
+5) colspan
+    used to merge the cells horizontally (col wise)
+    Ex.
+        colspan="2"
+
+6) rowspan
+    used to merge the cells vertically
+    Ex.
+        rowspan="2"
+
+
+<span></span>
+*************
+    <span></span> tag, used to select the portion of content
+    <span></span> tag is inline element
+    <span></span> tag used to display validations
+ 
+
+ iframe
+ ******
+    iframe tag used to 
+        1) open the pdf files
+        2) play youtube videos
+        3) include other webpages
+        4) open google maps
+        5) open wikipedia files
+
+Forms
+*****
+    collection of related data called as form
+    Ex.
+        Login Form
+        Registration Form
+        Enrollment Form
+        ---
+        ---
+        ---
+
+Tags
+****
+<form action="" method="" name="" onsubmit="" onreset=""></form>
+    <form></form> tag, used to create forms in webpages
+    <form></form> tag supports five attributes
+    1) action
+        used to connect to Backend
+    2) method="GET/POST/PUT/DELETE"
+            method attribute supports 4 methods
+            1) GET - used to read data from backend
+            2) POST - used to send data to backend
+            3) PUT - used to update backend data
+            4) DELETE - used to delete backend data
+    3) name
+            used to assign logical name to the form
+            Ex.
+                name="regForm"
+                    where "regForm" is the logical name of the form
+
+    4) onsubmit
+            used to handle the submit event
+            Ex.
+                onsubmit="register()"
+                    when ever we click submit button, automatically "register()" function will execute in 
+                    JavaScript
+
+    5) onreset
+            used to handle reset event
+            Ex.
+                onreset="cancel()"
+                    when ever we click cancel button, automatically "cancel()" function will execute in JavaScript
+
+<input type="" name="" placeholder="">
+    <input> tag is non paired tag
+    placeholder attribute, used to display hint text (helper text)
+
+Radio buttons
+*************
+    Radio buttons also called as single selection controls
+
+Check box
+*********
+    Check boxes also called as multi selection controls
+
+dropdown
+********
+    <select></select> tag, used to create the dropdowns in webpages
+    <option></option> tag, used to populate the options to dropdown
+
+textarea
+*********
+    <textarea></textarea> tag, used to enter text like "address"
+
+submit & reset buttons
+**********************
+
+positions
+*********
+    css supports five positions
+    1)relative
+    2)absolute
+    3)fixed
+    4)sticky
+    5)static
+
+relative
+********
+    moving element from it's origin called as relative position
+
+    Note : because of relative positions, other elements never effect in layout
+
+z-index
+*******
+    z-index released in CSS3
+    z-index, used to change the order of elements in stack
+    Ex.
+        z-index : 100;
+
+absolute
+********
+    moving elements with respect to closest ancestor(parent) called as absolute position
+    Ex.
+        position: absolute;
+        left:
+        right:
+        top:
+        bottom:
+
+    Note : because of absolute position, other elements will effect in layout
+
+what are the differences between relative position and absolute position ?
+
+**********************************************************************************************************
+                    relative position                       absolute position
+**********************************************************************************************************
+1) moving element from starting                         moving element with respect to closest
+   position called as relative position                 parent(ancestor) called as absolute position
+
+   syntax.                                              syntax.
+        position: relative;                                 position: absolute;
+
+2) because of relative position                         because of absolute position, other elements
+   other elements never effects                         will effect in webpage
+   in webpage
+**********************************************************************************************************
+
+fixed
+*****
+    fix html element on webpage called as fixed position
+    syntax.
+            position: fixed;
+            left :
+            right :
+            top :
+            bottom :
+
+sticky
+******
+    while scrolling, element will stick on either top/bottom of webpage
+    syntax.
+            position: sticky;
+            
+Note : default position is "static"
+
+
+border-box
+**********
+    in border-box, "padding and border of an element" included to "original width and height" of an element
+    syntax.
+            box-sizing : border-box;
