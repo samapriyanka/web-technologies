@@ -829,3 +829,216 @@ border-box
     in border-box, "padding and border of an element" included to "original width and height" of an element
     syntax.
             box-sizing : border-box;
+
+Lists
+*****
+    HTML, Supports three types of Lists
+    1) Ordered List
+    2) Unordered List
+    3) Definition List
+
+Ordered List
+************
+    <ol></ol> is the tag, used to create Ordered List
+    <li></li> is the tag, used to create List Item
+
+    syntax.
+            <ol>
+                <li></li>
+                ---
+                ---
+                ---
+            </ol>
+    Attributes
+    1) type = "A" / "a" / "I" / "i" / 1
+        used to change the list styles
+        default is "number"
+    2) start
+        used to start the list with required number
+        start="10"
+        list starts with 10
+    3) reversed
+        used to reverse the list number
+
+unordered list
+**************
+    <ul></ul> is the tag, used to create unordered list
+    syntax.
+            <ul>
+                <li></li>
+                <li></li>
+                ---
+                ---
+                ---
+            </ul>
+    Attributes
+    **********
+    1) type="disk" / "circle" / "square"
+    default is "disk"
+
+Nested List
+***********
+    one list inside another list called as Nested List
+
+Definition List
+***************
+    <dl></dl> is the tag, used to create Definition List
+    <dt></dt> is the tag, used to create Definition Term
+    <dd></dd> is the tag, used to create Definition description
+
+    syntax
+            <dl>
+                <dt></dt>
+                <dd></dd>
+                <dd></dd>
+                ---
+                ---
+                ---
+                <dt></dt>
+                <dd></dd>
+                <dd></d>>
+                ---
+                ---
+                <dt></dt>
+                <dd></dd>
+                <dd></dd>
+                ---
+                ---
+                ---
+            </dl>  
+
+<marquee></marquee>
+          used to scroll the html element
+
+attributes
+**********
+1) direction="right" / "left" / "up" / "down"
+    default direction is "left"
+2) scrollamount
+    used to control the "scroll speed"
+3) width
+    used to define "scroll area" on webpage
+
+
+pseudo classes
+**************
+    pseudo classes are used to set, special state to an element
+    we will apply pseudo classes by using ":"
+    Ex.
+            :hover
+            :first-of-type
+            :last-of-type
+            :nth-child
+            :first-child
+            :last-child
+            ---
+            ---
+            :checked
+            :active
+            :visited
+            :link
+            :disabled
+            :not(selector)
+            :empty
+
+pseudo elements
+***************
+    pseudo elements are used to select portion of html element
+    we will apply pseudo elements with the help of "::"
+Ex.
+    ::before
+    ::after
+    ::first-line
+    ::first-letter
+    ::marker
+    ::placeholder
+
+CSS Flex:
+    CSS Flex, used to move element(html element) horizontally
+    CSS Flex is one dimensional
+    CSS Flex, mainly on "content" not on "layout design"
+    In CSS Flex, parent and child relationship mandatory
+    parent element called as "container" element and child element called as "flex item"
+    horizontal axis called as "main axis" and vertical axis called as "cross axis"
+
+    Properties:
+    **********
+    1) display: flex;
+            Used to convert block level elements to inline elements
+            This property applicable to only "parent element"
+
+    2) gap
+        Used to maintain gap between the flex items
+        Ex. gap: 20px;
+
+    3) justify-content: flex-start/center/flex-end/space-between/space-around/space-evenly
+        Used to move flex items horizontally
+        default value is "flex-start"
+
+    4) align-items: flex-start/center/flex-end/stretch;
+        Used to move flex items vertically
+        "height" property is mandatory to use align -items Ex. height: 100vh; vh=viewport height(takes entire page)
+        default value is "stretch"
+
+    5) order 
+        Used to change the order of flex items 
+        Ex. order: 10;
+
+    6) flex-direction: row/row-reverse/column/cloumn-reverse;
+        Used to change the direction of flex items
+        default direction is "row"
+
+    7) flex-wrap: wrap/wrap-reverse/nowrap;
+        Used to wrap the flex items
+        default value is "nowrap"
+-------------------------------------------------------------------------------
+              What are the differences between flex and grid ?
+-------------------------------------------------------------------------------
+            Flex                                grid
+*******************************************************************************
+    1)  Flex is one dimensional             Grid is two dimensional
+    
+    2) Flex mainly on content               Grid mainly on design
+
+    3) we will intialize flex by            we will intialize grid by using
+       using  display: flex;                     display: grid;
+
+    4) in flex, we need parent and child    in grid also, we need parent and child
+       relationship                          relationship
+
+    5) by deafult flex is "responsive"       by deafult grid also "responsive"
+
+
+Grid properties :
+----------------------
+1) display: grid;
+    used to intialize the grid layout
+
+2) grid-template-rows
+    used to intialize the grid layout rows
+    Ex. 
+        grid-template-rows: 15% 70% 15%;
+                          : 10% 10% 40% 40%;
+                          : 1fr 1fr 1fr;
+                          : 1fr 2fr 1fr;
+                          : 10% 1fr 1fr; 
+
+3) grid-template-columns
+    used to intialize the grid layout columns
+    Ex. 
+        grid-template-columns: 15% 75% 10%;
+
+4) gap
+    maintain gap between grid items
+    Ex. gap: 20px;
+
+5) grid-column
+    used to define vertical edges
+    Ex. grid-column: 1/4;
+                starts at 1 and ends at 4
+
+5) grid-row
+    used to define horizontal edges
+    Ex. grid-row: 1/2;
+                starts at 1 and ends at 2
+
